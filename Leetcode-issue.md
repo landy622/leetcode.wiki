@@ -15,3 +15,21 @@ Pay attention on the following codes area;
             nums[start] = nums[i];
             start++;            
            }
+
+#54 Spiral Matrix
+     //need to new a list to save the results
+     List<Integer> list = new ArrayList<Integer>();//注意此处ArrayList<Integer>()；否则list里的值无法转为Integer;
+     
+     //Pay attention on the last two "if"; need to verify the rowbegin <= rowend and colbegin <= colend;
+     if ( rowbegin <= rowend) {
+            for ( int i = colend; i >= colbegin; i--)
+            list.add(matrix[rowend][i]);
+        }
+        rowend--;
+            //向上走
+            if ( colbegin <= colend) {
+            for ( int i = rowend; i >= rowbegin; i--){
+                list.add (matrix[i][colbegin]);
+            }
+        }
+            colbegin++;
