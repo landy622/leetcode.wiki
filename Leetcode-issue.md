@@ -1,5 +1,6 @@
 Pay attention on the following codes area;
 Traverse a linkedlist //遍历整个链表
+    
     while (head != null){
        head = head.next; // make sure have the statement added to avoid a endless loop.
     }
